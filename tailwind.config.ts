@@ -9,8 +9,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: '#3b82f6',
-        secondary: '#8b5cf6',
+        primary: '#2563eb',
+        secondary: '#334155',
+        accent: '#0f172a',
       },
     },
   },

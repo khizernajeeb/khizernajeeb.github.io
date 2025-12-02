@@ -1,6 +1,13 @@
 import React from 'react'
 import type { Metadata } from 'next'
+import { Lato } from 'next/font/google'
 import './globals.css'
+
+const lato = Lato({
+  weight: ['300', '400', '700', '900'],
+  subsets: ['latin'],
+  display: 'swap',
+})
 
 export const metadata: Metadata = {
   title: 'Khizer Najeeb | Portfolio',
@@ -14,7 +21,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={lato.className}>{children}</body>
     </html>
   )
 }
